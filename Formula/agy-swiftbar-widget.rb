@@ -1,17 +1,16 @@
 class AgySwiftbarWidget < Formula
   desc "SwiftBar widget for monitoring agy usage"
-  homepage "https://github.com/Shempaiii/Claude-Usage-Tracker"
-  url "https://github.com/Shempaiii/Claude-Usage-Tracker.git", branch: "main"
-  version "1.0.0"
+  homepage "https://github.com/Shempaiii/agy-usage"
+  url "https://github.com/Shempaiii/agy-usage.git", branch: "main"
+  version "1.0.1"
 
   depends_on "python@3.12"
   depends_on "tmux"
 
   def install
-    # The files are in SwiftBar-Widget
-    (share/"agy-swiftbar-widget").install "SwiftBar-Widget/agy_usage.30s.py"
-    (share/"agy-swiftbar-widget").install "SwiftBar-Widget/get_agy_usage.sh"
-    (share/"agy-swiftbar-widget").install "SwiftBar-Widget/setup_widget.sh"
+    (share/"agy-swiftbar-widget").install "agy_usage.30s.py"
+    (share/"agy-swiftbar-widget").install "get_agy_usage.sh"
+    (share/"agy-swiftbar-widget").install "setup_widget.sh"
   end
 
   def caveats
